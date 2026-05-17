@@ -1,0 +1,70 @@
+{
+  "nav": {
+    "home": "Home",
+    "technology": "Technology",
+    "pipeline": "Pipeline",
+    "news": "News",
+    "publications": "Publications",
+    "about": "About",
+    "careers": "Careers",
+    "lang": "en"
+  },
+  "hero": {
+    "title": "AI-Powered Digital Drug Simulation Platform",
+    "subtitle": "Mining intrinsic mechanisms of actions (MOAs) of drugs",
+    "cta": "Learn More"
+  },
+  "coreValues": {
+    "digitalPlatform": {
+      "title": "Digital Simulation Platform",
+      "subtitle": "Mining MOAs of drugs",
+      "desc": "Establishing digital models reflecting etiologies and pathologies of human diseases as well as pharmacology and MOAs of drugs"
+    },
+    "innovation": {
+      "title": "Systematic Innovation",
+      "subtitle": "Delivering novel targets and new MOAs",
+      "desc": "Boosting new drug pipelines for unmet clinical needs"
+    },
+    "virtualTrial": {
+      "title": "Virtual Clinical Trials",
+      "subtitle": "Precision Medicine Paradigm",
+      "desc": "Accurate assessment of drug targets | Precise simulation of drug efficacy | Precisely pinpoint applicable indications | Accurately predicting responders"
+    }
+  },
+  "news": {
+    "title": "NEWS",
+    "subtitle": "Company News",
+    "viewMore": "View More"
+  },
+  "footer": {
+    "contact": "Contact",
+    "address": "Address",
+    "beijing": "Beijing Haidian Beijing Satellite Manufacturing Factory Science Park",
+    "shenzhen": "Guangdong Shenzhen Microsoft Ketong Building",
+    "email": "support@philrivers.com",
+    "copyright": "© 2019 Phil Rivers Technology (Beijing) Ltd. All Rights Reserved",
+    "icp": "京ICP备17032047号"
+  },
+  "pages": {
+    "technology": {
+      "title": "Technology",
+      "desc": "Our digital simulation platform integrates bioinformatics, computational biology and machine learning technologies to provide comprehensive computational support for drug discovery."
+    },
+    "pipeline": {
+      "title": "Pipeline",
+      "desc": "We have multiple innovative drug pipelines focused on unmet clinical needs."
+    },
+    "about": {
+      "title": "About Us",
+      "desc": "Phil Rivers Technology (Beijing) Ltd. is an AI-driven new drug R&D company."
+    },
+    "careers": {
+      "title": "Careers",
+      "desc": "Join us in advancing the AI-driven drug discovery revolution."
+    },
+    "publications": {
+      "title": "Publications",
+      "desc": "Our research team has published multiple academic papers in top journals."
+    }
+  }
+}

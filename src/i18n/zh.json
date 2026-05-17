@@ -1,0 +1,70 @@
+{
+  "nav": {
+    "home": "首页",
+    "technology": "核心技术",
+    "pipeline": "管线进展",
+    "news": "公司动态",
+    "publications": "学术成果",
+    "about": "关于我们",
+    "careers": "人才发展",
+    "lang": "zh"
+  },
+  "hero": {
+    "title": "AI驱动的数字药物模拟平台",
+    "subtitle": "挖掘药物作用机制（MOAs）的数字模拟平台",
+    "cta": "了解更多"
+  },
+  "coreValues": {
+    "digitalPlatform": {
+      "title": "数字模拟平台",
+      "subtitle": "挖掘药物作用机制（MOAs）",
+      "desc": "建立反映人类疾病病因学、病理学的数字模型，以及药物药理学和MOAs"
+    },
+    "innovation": {
+      "title": "系统性创新",
+      "subtitle": "递送新靶点和新MOAs",
+      "desc": "为未满足的临床需求推动新药管线"
+    },
+    "virtualTrial": {
+      "title": "虚拟临床试验",
+      "subtitle": "精准医疗新范式",
+      "desc": "准确评估药物靶点 | 精确模拟药物疗效 | 精准定位适应症 | 准确预测疗效响应者"
+    }
+  },
+  "news": {
+    "title": "NEWS",
+    "subtitle": "公司动态",
+    "viewMore": "查看更多"
+  },
+  "footer": {
+    "contact": "联系方式",
+    "address": "地址",
+    "beijing": "北京 海淀 北京卫星制造厂科技园",
+    "shenzhen": "广东 深圳 微软科通大厦",
+    "email": "support@philrivers.com",
+    "copyright": "© 2019 北京哲源科技有限责任公司版权所有",
+    "icp": "京ICP备17032047号"
+  },
+  "pages": {
+    "technology": {
+      "title": "核心技术",
+      "desc": "我们的数字模拟平台整合了生物信息学、计算生物学和机器学习技术，为药物研发提供全面的计算支持。"
+    },
+    "pipeline": {
+      "title": "管线进展",
+      "desc": "我们拥有多个创新药物管线，专注于未满足的临床需求。"
+    },
+    "about": {
+      "title": "关于我们",
+      "desc": "北京哲源科技有限责任公司是一家AI驱动的新药研发公司。"
+    },
+    "careers": {
+      "title": "人才发展",
+      "desc": "加入我们，一起推动AI驱动的药物研发革命。"
+    },
+    "publications": {
+      "title": "学术成果",
+      "desc": "我们的研究团队在顶级期刊发表了多篇学术论文。"
+    }
+  }
+}

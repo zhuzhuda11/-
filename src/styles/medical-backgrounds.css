@@ -1,0 +1,170 @@
+/* ===== MEDICAL-TECH BACKGROUND EFFECTS ===== */
+
+/* Noise texture overlay — subtle grain like a microscope slide */
+.bg-noise-overlay {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 9999;
+  mix-blend-mode: overlay;
+  opacity: 0.03;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)'/%3E%3C/svg%3E");
+  background-size: 256px 256px;
+}
+
+/* Slow gradient shift — atmospheric background animation */
+.bg-gradient-atmosphere {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 0;
+  background:
+    radial-gradient(ellipse 90% 70% at 15% 25%, rgba(70,139,88,0.12) 0%, transparent 55%),
+    radial-gradient(ellipse 80% 60% at 72% 55%, rgba(110,190,239,0.12) 0%, transparent 55%),
+    radial-gradient(ellipse 70% 50% at 50% 78%, rgba(72,187,120,0.10) 0%, transparent 55%),
+    radial-gradient(ellipse 65% 55% at 82% 12%, rgba(242,155,125,0.10) 0%, transparent 55%),
+    radial-gradient(ellipse 55% 45% at 35% 65%, rgba(214,168,74,0.07) 0%, transparent 55%);
+  animation: atmosphereDrift 18s ease-in-out infinite alternate;
+}
+
+@keyframes atmosphereDrift {
+  0% {
+    opacity: 0.5;
+    transform: scale(1) translate(0, 0);
+  }
+  33% {
+    opacity: 1;
+    transform: scale(1.05) translate(-10px, 8px);
+  }
+  66% {
+    opacity: 0.75;
+    transform: scale(0.98) translate(6px, -4px);
+  }
+  100% {
+    opacity: 0.9;
+    transform: scale(1.02) translate(-4px, -6px);
+  }
+}
+
+/* Scanline overlay — scientific instrument aesthetic */
+.scanline-overlay {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  z-index: 1;
+  overflow: hidden;
+  opacity: 0.04;
+}
+
+.scanline-overlay::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  right: 0;
+  height: 1.5px;
+  background: linear-gradient(90deg, transparent, #6ebeef, #48bb78, #6ebeef, transparent);
+  animation: scanlineSweep 8s linear infinite;
+}
+
+@keyframes scanlineSweep {
+  0% { top: -1.5px; }
+  100% { top: 100%; }
+}
+
+/* Animated vignette for section depth */
+.vignette-radial {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  z-index: 0;
+  background: radial-gradient(ellipse at center, transparent 40%, rgba(0,0,0,0.03) 100%);
+}
+
+/* Cell membrane pattern — phospholipid bilayer-like */
+.bg-membrane {
+  background-image:
+    radial-gradient(circle 12px, rgba(110,190,239,0.06) 40%, transparent 60%),
+    radial-gradient(circle 8px, rgba(72,187,120,0.05) 40%, transparent 60%);
+  background-size: 60px 40px, 60px 40px;
+  background-position: 0 0, 30px 20px;
+}
+
+/* Data dot matrix */
+.bg-data-dots {
+  background-image: radial-gradient(circle 1.5px, rgba(110,190,239,0.15) 40%, transparent 40%);
+  background-size: 28px 28px;
+  animation: dotPulse 4s ease-in-out infinite;
+}
+
+@keyframes dotPulse {
+  0%, 100% { opacity: 0.6; }
+  50% { opacity: 1; }
+}
+
+/* Hexagon clip decoration */
+.hexagon-clip {
+  clip-path: polygon(50% 0%, 100% 25%, 100% 75%, 50% 100%, 0% 75%, 0% 25%);
+}
+
+/* Breathing glow pulse — slow 4s cycle */
+@keyframes breatheGlow {
+  0%, 100% {
+    box-shadow: 0 0 20px rgba(110,190,239,0.1), 0 0 60px rgba(110,190,239,0.05);
+  }
+  50% {
+    box-shadow: 0 0 40px rgba(110,190,239,0.25), 0 0 100px rgba(110,190,239,0.12);
+  }
+}
+
+.breathe-glow {
+  animation: breatheGlow 4s ease-in-out infinite;
+}
+
+/* Dramatic section reveal */
+@keyframes dramaticReveal {
+  0% {
+    opacity: 0;
+    transform: translateY(60px) scale(0.96);
+    filter: blur(8px);
+  }
+  60% {
+    opacity: 0.8;
+    filter: blur(2px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+    filter: blur(0);
+  }
+}
+
+.dramatic-reveal {
+  animation: dramaticReveal 1s cubic-bezier(0.22, 0.61, 0.36, 1) forwards;
+}
+
+/* Floating molecule decoration */
+.molecule-float {
+  animation: moleculeFloat 8s ease-in-out infinite;
+}
+
+@keyframes moleculeFloat {
+  0%, 100% { transform: translateY(0) rotate(0deg); }
+  25% { transform: translateY(-15px) rotate(2deg); }
+  50% { transform: translateY(-8px) rotate(-1deg); }
+  75% { transform: translateY(-20px) rotate(1deg); }
+}
+
+/* Gradient text shimmer */
+.text-shimmer {
+  background: linear-gradient(90deg, #468b58 0%, #6ebeef 25%, #48bb78 50%, #6ebeef 75%, #468b58 100%);
+  background-size: 200% 100%;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  animation: shimmerSlide 3s linear infinite;
+}
+
+@keyframes shimmerSlide {
+  0% { background-position: 200% 0; }
+  100% { background-position: -200% 0; }
+}
